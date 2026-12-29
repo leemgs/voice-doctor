@@ -1472,7 +1472,7 @@ function toggleNav() {
 }
 
 // Scroll reveal
-const observer = new IntersectionObserver((entries) => {
+const observer = typeof IntersectionObserver === "function" ? new IntersectionObserver((entries) => {
   entries.forEach((entry, i) => {
     if (entry.isIntersecting) {
       setTimeout(() => {
@@ -1481,9 +1481,12 @@ const observer = new IntersectionObserver((entries) => {
       observer.unobserve(entry.target);
     }
   });
-}, { threshold: 0.1 });
+}, { threshold: 0.1 }) : null;
 
-document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+document.querySelectorAll('.reveal').forEach(el => {
+  if (observer) observer.observe(el);
+  else el.classList.add('visible');
+});
 
 // Nav active state on scroll
 const sections = document.querySelectorAll('section[id]');
