@@ -6,6 +6,8 @@
 
 이명연구랩(Tinnitus Research Lab) — 이명·난청 연구 소개 정적 웹사이트
 
+> 📊 **문서·시각화 대시보드:** [docs/README.md](docs/README.md) — 섹션 지도, 콘텐츠 대시보드, 단일 HTML vs ZIP 비교 SVG 4장과 문서 정리.
+
 ## 개요
 
 이명연구랩(Tinnitus Research Lab)의 이명·난청 연구를 소개하는 정적 웹사이트입니다. `tinnitus-research-lab.html` 페이지와 자료 압축본(`tinnitus-research-lab.zip`)으로 구성되어 있습니다.
